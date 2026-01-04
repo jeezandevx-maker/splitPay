@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+.font-light {
+  font-weight: 300;
+}
+.font-weight-200 {
+  font-weight: 300;
+}
+
+.font-weight-400 {
+  font-weight: 400;
+}
+
+.font-weight-500 {
+  font-weight: 500;
+}
+
+.font-weight-600 {
+  font-weight: 600;
+}
+.font-weight-700 {
+  font-weight: 700;
+}
+.font-weight-800 {
+  font-weight: 800;
+}
+.font-weight-900 {  
+  font-weight: 900;
+}
+
+.w-100p {
+  width: 100%;
+}
+
+.py-8 {
+    padding-block: calc(var(--spacing) * 8);
+}
